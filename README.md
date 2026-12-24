@@ -49,7 +49,7 @@ My ambition is to advance scientific research and engineer technologies that sol
 
 ### Humanoid Robotics
 
-Designing ** intelligent humanoid robot** as a mobile pedagogical assistant for practical robotics and AI education in Congolese universities.
+Designing **intelligent humanoid robot** as a mobile pedagogical assistant for practical robotics and AI education in Congolese universities.
 
 `Mechanical Design` · `3D Printing` · `Embedded Systems` · `Motion Control` · `Human-Robot Interaction`
 
