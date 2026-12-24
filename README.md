@@ -24,47 +24,31 @@
 
 ## About Me
 
-I'm **Rommy Gerard**, an aspiring AI researcher and robotics engineer from Lubumbashi, Democratic Republic of the Congo.
+## \<span style="color:#00D9FF;">01.\</span> About Me
 
-My work and research interests focus on designing intelligent systems that combine artificial intelligence, software engineering, robotics and embedded technologies.
+I'm **Rommy Gerard**, an AI researcher and robotics engineer based in Lubumbashi, DRC.
 
-I'm particularly interested in:
+I work at the intersection of **Artificial Intelligence, Machine Learning and Robotics**, with a focus on building intelligent systems and accessible engineering solutions.
 
-- Artificial Intelligence & Machine Learning
-- Deep Learning & Neural Networks
-- Robotics & Mechatronics
-- ROS 2 & Autonomous Systems
-- Computer Vision
-- Intelligent Automation
-- Predictive Maintenance
-- Embedded Systems
+\<p> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Robotics-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Robotics-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/ROS_2-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/ROS_2-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Embedded_Systems-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Embedded_Systems-00D9FF?style=flat-square\&labelColor=111827)" /> \</p>
 
-My long-term ambition is to contribute to scientific research and develop accessible technological solutions that address real-world challenges, particularly in Africa.
+My ambition is to advance scientific research and engineer technologies that solve real-world problems.
 
 ---
 
-## Research & Projects
+## \<span style="color:#00D9FF;">02.\</span> Research & Projects
 
 ### Humanoid Robotics
 
-Developing a intelligent humanoid robot designed to serve as a mobile pedagogical assistant for practical learning in robotics and artificial intelligence at Congolese universities.
+Designing a **low-cost intelligent humanoid robot** as a mobile pedagogical assistant for practical robotics and AI education in Congolese universities.
 
-**Focus areas:**
-- Mechanical design and 3D printing.
-- Embedded systems and microcontroller programming.
-- Servo motor control and actuation.
-- Intelligent robotic architecture.
-- Human-robot interaction.
+`Mechanical Design` · `3D Printing` · `Embedded Systems` · `Motion Control` · `Human-Robot Interaction`
 
 ### Predictive Maintenance
 
-Academic research exploring machine learning approaches for predictive maintenance and intelligent industrial systems.
+Exploring machine learning techniques for intelligent industrial monitoring and predictive maintenance.
 
-**Focus areas:**
-- Data analysis and preprocessing.
-- Machine learning algorithms.
-- Predictive modeling.
-- Intelligent industrial monitoring.
+`Data Analysis` · `Machine Learning` · `Predictive Modeling` · `Industrial Intelligence`
 
 ---
 
