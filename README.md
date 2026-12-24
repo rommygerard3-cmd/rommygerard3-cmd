@@ -47,7 +47,7 @@ My long-term ambition is to contribute to scientific research and develop access
 
 ### Humanoid Robotics
 
-Developing a low-cost intelligent humanoid robot designed to serve as a mobile pedagogical assistant for practical learning in robotics and artificial intelligence at Congolese universities.
+Developing a intelligent humanoid robot designed to serve as a mobile pedagogical assistant for practical learning in robotics and artificial intelligence at Congolese universities.
 
 **Focus areas:**
 - Mechanical design and 3D printing.
