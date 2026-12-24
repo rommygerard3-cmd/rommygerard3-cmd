@@ -14,29 +14,38 @@
 
 <br><br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rommygerard3-cmd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Profile Views](https://komarev.com/ghpvc/?username=rommygerard3-cmd&style=for-the-badge&color=00D9FF)](https://github.com/rommygerard3-cmd)
+<a href="https://github.com/rommygerard3-cmd">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=rommygerard3-cmd&style=for-the-badge&color=00D9FF" />
 
 </div>
 
 ---
 
-## About Me
+## 01. About Me
 
-## \<span style="color:#00D9FF;">01.\</span> About Me
-
-I'm **Rommy Gerard**, an AI researcher and robotics engineer based in Lubumbashi, DRC.
+I'm **Rommy Gerard**, an AI researcher and robotics engineer based in Lubumbashi, Democratic Republic of the Congo.
 
 I work at the intersection of **Artificial Intelligence, Machine Learning and Robotics**, with a focus on building intelligent systems and accessible engineering solutions.
 
-\<p> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Robotics-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Robotics-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/ROS_2-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/ROS_2-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square\&labelColor=111827)" /> \<img src="[https://img.shields.io/badge/Embedded_Systems-00D9FF?style=flat-square&labelColor=111827](https://img.shields.io/badge/Embedded_Systems-00D9FF?style=flat-square\&labelColor=111827)" /> \</p>
+<p>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/Robotics-00D9FF?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/ROS_2-00D9FF?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/Embedded_Systems-00D9FF?style=flat-square&labelColor=111827" />
+</p>
 
 My ambition is to advance scientific research and engineer technologies that solve real-world problems.
 
 ---
 
-## \<span style="color:#00D9FF;">02.\</span> Research & Projects
+## 02. Research & Projects
 
 ### Humanoid Robotics
 
@@ -52,7 +61,7 @@ Exploring machine learning techniques for intelligent industrial monitoring and 
 
 ---
 
-## Technical Skills
+## 03. Technical Skills
 
 <div align="center">
 
@@ -95,41 +104,39 @@ Exploring machine learning techniques for intelligent industrial monitoring and 
 
 ---
 
-## GitHub Analytics
+## 04. GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rommygerard3-cmd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rommygerard3-cmd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=00D9FF&icon_color=00D9FF" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rommygerard3-cmd&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rommygerard3-cmd&layout=compact&theme=tokyonight&hide_border=true&title_color=00D9FF" />
 
 <br><br>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=rommygerard3-cmd&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com?user=rommygerard3-cmd&theme=tokyonight&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 
 </div>
 
 ---
 
-## Research Vision
-
-> Engineering intelligent machines, advancing scientific research, and building accessible technologies to solve real-world problems.
+## 05. Research Vision
 
 <div align="center">
 
+> Engineering intelligent machines, advancing scientific research, and building accessible technologies to solve real-world problems.
+
+<br>
+
 ### THINK. RESEARCH. BUILD. INNOVATE.
 
-**Lubumbashi, Democratic Republic of the Congo 🇨🇩**
+**Lubumbashi, Democratic Republic of the Congo**
 
 <br>
 
 <img src="https://img.shields.io/badge/Driven_by-Science_%26_Innovation-00D9FF?style=for-the-badge" />
 
-</div>
-
----
-
-<div align="center">
+<br><br>
 
 *Exploring the intersection of Artificial Intelligence, Robotics and Engineering.*
 
